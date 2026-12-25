@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5ec435a5d9c19454aabb57a005bb7506, type: 3}
+  m_Name: "WD_Bo\xEEtePizza"
+  m_EditorClassIdentifier: Assembly-CSharp::WasteData
+  displayName: "Bo\xEEte \xE0 pizza"
+  correctBin: 0
+  isDifficult: 1
+  explanation: "Une bo\xEEte vid\xE9e se trie, m\xEAme un peu grasse."
+  prefab: {fileID: 8495657502737572669, guid: ac2c082391f29aa4f9fc9ea800894dc3, type: 3}

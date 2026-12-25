@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5ec435a5d9c19454aabb57a005bb7506, type: 3}
+  m_Name: WD_CanetteAluminium
+  m_EditorClassIdentifier: Assembly-CSharp::WasteData
+  displayName: Canette en aluminium
+  correctBin: 0
+  isDifficult: 0
+  explanation: "C'est un emballage en m\xE9tal, recyclable \xE0 l'infini."
+  prefab: {fileID: 4576128716480454108, guid: 51c0af37f62c0e74d806bacb7d541065, type: 3}

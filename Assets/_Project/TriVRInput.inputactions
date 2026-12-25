@@ -1,0 +1,36 @@
+{
+    "version": 1,
+    "name": "TriVRInput",
+    "maps": [
+        {
+            "name": "Game",
+            "id": "3a4310f4-1056-4fca-adf4-75bac7d0a9b7",
+            "actions": [
+                {
+                    "name": "ToogleBag",
+                    "type": "Button",
+                    "id": "e166d470-81d1-4025-8a60-501969b962e9",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false,
+                    "priority": 0
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "a9c0cd25-0536-4829-b1e1-d1bb66ffcf91",
+                    "path": "<XRController>{LeftHand}/{PrimaryButton}",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "ToogleBag",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}

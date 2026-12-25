@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5ec435a5d9c19454aabb57a005bb7506, type: 3}
+  m_Name: WD_BouteilleEauPlastiqueNaine
+  m_EditorClassIdentifier: Assembly-CSharp::WasteData
+  displayName: Bouteille en plastique naine
+  correctBin: 0
+  isDifficult: 0
+  explanation: Tous les emballages en plastique vont dans la jaune.
+  prefab: {fileID: 8595772514438813152, guid: 2c66b39286c90dd47b5b4541ed715db1, type: 3}
